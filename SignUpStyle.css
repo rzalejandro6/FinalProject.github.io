@@ -1,0 +1,46 @@
+body {
+    font-family: Arial, sans-serif;  
+    color: #000000;                  
+}
+
+/* Headings */
+h1 {
+    font-size: 2rem; 
+    margin: 0;        
+}
+
+/* Links */
+a {
+    color: #000000;          
+    text-decoration: none;  
+    font-weight: bold;       
+}
+
+a:hover {
+    text-decoration: underline; 
+}
+
+/* Inputs common style */
+input {
+    background-color: #ffffff;  
+    color: #000000;             
+    font-size: 1rem;
+}
+
+input::placeholder {
+    color: #000000; 
+}
+
+/* Buttons common style */
+button {
+    transition: background-color 0.3s; 
+}
+
+button:hover {
+    background-color: #585d77; 
+}
+
+/* Links inside wrapper div spacing */
+.wrapper div a {
+    margin-top: 10px; 
+}
